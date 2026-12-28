@@ -4,7 +4,7 @@ const bgMenu = document.querySelector(".wrapper-menu .bg-menu");
 // let widthScreen = screen.width;
 
 addEventListener("scroll", function () {
-  if (screen.width > 700) {
+  if (window.innerWidth > 700) {
     bgMenu.style.opacity = "0";
     if (window.scrollY !== 0) {
       // console.log(window.scrollY)
@@ -48,6 +48,14 @@ close.addEventListener("click", function () {
   menu.style.boxShadow = "none";
 });
 
+// kalau layar dilebarkan saat menu terbuka, tutup dulu menunya
+addEventListener("resize", function () {
+  if (window.innerWidth > 700) {
+    if (listMenu.classList.contains("active")) close.click();
+    menu.style.height = "";
+  }
+});
+
 //Testimonial Data
 const testimonials = [
   {
@@ -89,17 +97,6 @@ let nextBtn = document.getElementById("next");
 let prevBtn = document.getElementById("prev");
 let earth = document.getElementById("earth");
 
-nextBtn.addEventListener("click", () => {
-  i = (j + i + 1) % j;
-  displayTestimonial();
-  controlEarth(1);
-});
-prevBtn.addEventListener("click", () => {
-  i = (j + i - 1) % j;
-  displayTestimonial();
-  controlEarth(0);
-});
-
 let controlEarth = (e) => {
   if (e == 1) {
     deg += 72;
@@ -116,117 +113,82 @@ let displayTestimonial = () => {
     <p>${testimonials[i].desc}</p>
     `;
 };
-window.onload = displayTestimonial;
+// bumi & data sampah cuma ada di halaman informasi
+if (testimonialContainer) {
+  nextBtn.addEventListener("click", () => {
+    i = (j + i + 1) % j;
+    displayTestimonial();
+    controlEarth(1);
+  });
+  prevBtn.addEventListener("click", () => {
+    i = (j + i - 1) % j;
+    displayTestimonial();
+    controlEarth(0);
+  });
+  displayTestimonial();
+}
 
 // chart tahun
-const info22 = document.getElementById("info2-22");
-const info21 = document.getElementById("info2-21");
-const info20 = document.getElementById("info2-20");
-const info19 = document.getElementById("info2-19");
-const info18 = document.getElementById("info2-18");
-const tahun = document.querySelectorAll(".wrapper-info2 .chart #tahun");
-let listTahun = document.querySelectorAll(".chart .list-tahun");
+const infoTahun = document.querySelectorAll(".wrapper-info2");
+const btnTahun = document.querySelectorAll(".wrapper-info2 .chart > .tahun");
+const listTahun = document.querySelectorAll(".chart .list-tahun");
 
-// cek tahun aktif
-// for(let i = 0; i < info2.length; i++){
-//   // console.log(info2[i])
-//   if(info2[i].classList.contains("active")){
-//     let classInfo = info2[i].className
-//     console.log(classInfo)
-//   }
-// }
+const tutupListTahun = () => {
+  listTahun.forEach((list) => list.classList.remove("active"));
+};
 
-for (let i = 0; i < tahun.length; i++) {
-  // console.log(tahun[i])
-
-  tahun[i].addEventListener("click", function () {
-    for (let i = 0; i < listTahun.length; i++)
-      listTahun[i].classList.toggle("active");
-    // console.log(listTahun[i])
+btnTahun.forEach((btn) => {
+  btn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    btn.nextElementSibling.classList.toggle("active");
   });
-}
+});
 
-// console.log(listTahun)
-
-for (let i = 0; i < listTahun.length; i++) {
-  listTahun[i].addEventListener("click", function (e) {
-    // console.log(e.target)
-    if (e.target.classList.contains("22")) {
-      // console.log(listTahun)
-      info22.style.display = "block";
-      info22.classList.add("active");
-      info21.style.display = "none";
-      info21.classList.remove("active");
-      info20.style.display = "none";
-      info20.classList.remove("active");
-      info19.style.display = "none";
-      info19.classList.remove("active");
-      info18.style.display = "none";
-      info18.classList.remove("active");
-    } else if (e.target.classList.contains("21")) {
-      info21.style.display = "block";
-      info21.classList.add("active");
-      info22.style.display = "none";
-      info22.classList.remove("active");
-      info20.style.display = "none";
-      info20.classList.remove("active");
-      info19.style.display = "none";
-      info19.classList.remove("active");
-      info18.style.display = "none";
-      info18.classList.remove("active");
-    } else if (e.target.classList.contains("20")) {
-      info20.style.display = "block";
-      info20.classList.add("active");
-      info22.style.display = "none";
-      info22.classList.remove("active");
-      info21.style.display = "none";
-      info21.classList.remove("active");
-      info19.style.display = "none";
-      info19.classList.remove("active");
-      info18.style.display = "none";
-      info18.classList.remove("active");
-    } else if (e.target.classList.contains("19")) {
-      info19.style.display = "block";
-      info19.classList.add("active");
-      info22.style.display = "none";
-      info22.classList.remove("active");
-      info21.style.display = "none";
-      info21.classList.remove("active");
-      info20.style.display = "none";
-      info20.classList.remove("active");
-      info18.style.display = "none";
-      info18.classList.remove("active");
-    } else if (e.target.classList.contains("18")) {
-      info18.style.display = "block";
-      info18.classList.add("active");
-      info22.style.display = "none";
-      info22.classList.remove("active");
-      info21.style.display = "none";
-      info21.classList.remove("active");
-      info20.style.display = "none";
-      info20.classList.remove("active");
-      info19.style.display = "none";
-      info19.classList.remove("active");
-    }
+listTahun.forEach((list) => {
+  list.addEventListener("click", function (e) {
+    const pilihan = e.target.closest(".tahun");
+    if (!pilihan) return;
+    // teks tombol "2021" -> panel dengan id "info2-21"
+    const id = "info2-" + pilihan.textContent.trim().slice(-2);
+    infoTahun.forEach((info) => {
+      info.classList.toggle("active", info.id === id);
+    });
+    tutupListTahun();
   });
-}
+});
 
-// slider artikel
-const btnPrev = document.querySelector(".wrapper-artikel .button .prev");
-const btnNext = document.querySelector(".wrapper-artikel .button .next");
-const wrapperCards = document.querySelector(".wrapper-artikel .wrapper-cards");
-const card = document.querySelector(".wrapper-artikel .wrapper-cards .card");
-
-// console.log(card.clientWidth)
+document.addEventListener("click", tutupListTahun);
 
 // filter card artikel
-let filterBtn = document.getElementsByClassName("btn-filter");
-filterCards(" ", "daurUlang");
+const filterBtn = document.getElementsByClassName("btn-filter");
+if (filterBtn.length) {
+  filterCards(filterBtn[0], "daurUlang");
+}
 
-for (let i = 0; i < filterBtn.length; i++) {
-  if (filterBtn[i].innerHTML === "Daur Ulang") {
-    filterBtn[i].classList.add("active");
+// link footer yang butuh perlakuan khusus di halaman informasi
+function bukaHash() {
+  if (location.hash === "#event" && filterBtn.length) {
+    filterCards(filterBtn[1], "event");
+    document.getElementById("topik").scrollIntoView();
+  } else if (location.hash === "#jenis-sampah") {
+    const jenis = document.querySelector(".wrapper-info2.active .jenis-sampah");
+    if (jenis) jenis.scrollIntoView();
   }
+}
+addEventListener("load", bukaHash);
+addEventListener("hashchange", bukaHash);
+
+// form kontak
+const contactForm = document.getElementById("contact-form");
+if (contactForm) {
+  contactForm.addEventListener("submit", function (e) {
+    // selama action masih kosong, jangan pura-pura terkirim
+    if (!contactForm.getAttribute("action")) {
+      e.preventDefault();
+      document.getElementById("form-info").innerHTML =
+        'Maaf, form ini belum aktif. Hubungi kami dulu lewat Instagram <a href="https://www.instagram.com/rubisold_/" target="_blank" rel="noopener">@rubisold_</a> ya.';
+    }
+  });
 }
 
 function filterCards(e, option) {

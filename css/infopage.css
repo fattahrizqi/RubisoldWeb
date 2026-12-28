@@ -7,7 +7,6 @@
 
 .container {
   width: 100%;
-  height: 200vh;
 }
 
 /* menu */
@@ -1390,13 +1389,22 @@ button#prev {
 } */
 
 /* artikel */
+#pantau {
+  scroll-margin-top: 220px;
+}
+
+#artikel,
+#topik,
+.jenis-sampah {
+  scroll-margin-top: 100px;
+}
+
 .wrapper-artikel {
-  height: 100vh;
   box-sizing: border-box;
   max-width: 1700px;
   margin: auto;
   margin-top: -15rem;
-  padding: 5rem;
+  padding: 5rem 5rem 0;
   /* background-color: skyblue; */
 }
 
@@ -1433,7 +1441,7 @@ button#prev {
 
 .wrapper-artikel .berita-terbaru .card .text {
   flex: 1;
-  background-image: url(../img/bg-card-berita.png);
+  background-image: url(../img/bg-card-berita.webp);
   background-size: cover;
   padding: 3rem 1.5rem;
   border-radius: 20px 0 0 20px;
@@ -1465,6 +1473,7 @@ button#prev {
   font-size: 1rem;
   font-weight: 700;
   color: #2d2d2d;
+  cursor: pointer;
 }
 .wrapper-artikel .berita-terbaru .card .image {
   flex: 1;
@@ -1555,7 +1564,7 @@ button#prev {
   background-color: #33c042;
 }
 .wrapper-artikel .topik-hangat .wrapper-cards {
-  display: inline-flex;
+  display: flex;
   box-sizing: border-box;
   /* position: relative; */
   flex-wrap: wrap;
@@ -1569,7 +1578,7 @@ button#prev {
   border: 1px solid rgba(107, 106, 88, 0.3);
   border-radius: 30px;
   padding: 1rem;
-  width: calc(100% / 4.5);
+  width: calc((100% - 6rem) / 4);
   /* width: 360px; */
   /* height: 100px;  */
   /* flex-shrink: 0; */
@@ -1594,8 +1603,10 @@ button#prev {
   margin-bottom: 12px;
   color: #575757;
 }
+.wrapper-artikel .topik-hangat .wrapper-cards .card-artikel a,
 .wrapper-artikel .topik-hangat .wrapper-cards .card-artikel button {
   all: unset;
+  display: inline-block;
   font-size: 12px;
   font-weight: 500;
   padding: 4px 12px;
@@ -1637,7 +1648,7 @@ button#prev {
   }
 
   .wrapper-artikel .topik-hangat .wrapper-cards .card-artikel {
-    width: calc(100% / 2.2);
+    width: calc((100% - 2rem) / 2);
   }
 
   .wrapper-artikel .berita-tren .wrapper-cards {
@@ -1708,10 +1719,7 @@ button#prev {
 /* start footer */
 
 footer {
-  width: 100vw;
-  position: absolute;
-  left: 0;
-  /* margin-left: -80px; */
+  width: 100%;
   padding: 50px 0px;
   background-image: url("../img/wavefooter.svg");
   background-size: cover;
@@ -1825,11 +1833,6 @@ footer {
   background-color: #00dbd0;
 }
 
-@media (max-width: 850px) {
-  footer{
-    margin-left: -48px;
-  }
-}
 @media (max-width: 767px) {
   .footer-col {
     width: 50%;
@@ -1842,9 +1845,36 @@ footer {
     width: 100%;
   }
 }
-@media (max-width: 500px) {
-  footer{
-    margin-left: -22px;
+/* end footer */
+
+@media screen and (max-width: 440px) {
+  .wrapper-testimoni2 .content > button {
+    font-size: 1.4em;
+  }
+  .wrapper-info2 .chart .title,
+  .wrapper-info2 .chart .tahun,
+  .wrapper-info2 .chart .list-tahun .tahun {
+    font-size: 0.9rem;
+  }
+  .wrapper-info2 .chart .tahun,
+  .wrapper-info2 .chart .list-tahun {
+    margin-top: 0;
   }
 }
-/* end footer */
+
+.wrapper-info2 .chart > .tahun {
+  align-items: center;
+}
+
+@media screen and (max-width: 360px) {
+  .wrapper-info2 .chart .title,
+  .wrapper-info2 .chart > .tahun {
+    font-size: 0.75rem;
+  }
+  .wrapper-info2 .chart .dg {
+    width: 18px;
+  }
+  .wrapper-info2 .chart .dg .text {
+    font-size: 7.5px;
+  }
+}

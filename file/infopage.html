@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <title>Informasi</title>
     <link  rel="icon" href="../img/logo-circle.ico" type="image/x-icon"/>
     <link rel="stylesheet" href="../css/infopage.css" />
@@ -11,34 +13,27 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-     <link
-      rel="stylesheet"
-      href="https://unpkg.com/swiper@7/swiper-bundle.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
-    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/brands.min.css" />
     <script src="../script/script.js" defer></script>
-    <script src="../script/app.js" defer></script>
   </head>
   <body>
     <div class="container">
       <nav class="wrapper-menu" id="wrapper-menu">
         <div class="fix-menu">
           <div class="toggle-menu">
-            <img src="../img/menu.svg" class="hamburger active" />
-            <img src="../img/close.svg" class="close" />
+            <img src="../img/menu.svg" class="hamburger active" alt="Buka menu" />
+            <img src="../img/close.svg" class="close" alt="Tutup menu" />
           </div>
           <div class="logo">
             <img
               onclick="document.location.href='index.html'"
-              src="../img/logo.png"
+              src="../img/logo.png" alt="Rubisold"
               class="desk"
             />
             <img
               onclick="document.location.href='index.html'"
-              src="../img/logo.svg"
+              src="../img/logo.svg" alt="Rubisold"
               class="mobile"
             />
           </div>
@@ -65,7 +60,7 @@
           <div class="cta">
             <h1 class="title">
               Cari Tau Tentang <br />
-              <span class="keuntungan">Rubisold</span> DiSini
+              <span class="keuntungan">Rubisold</span> Di Sini
             </h1>
             <p class="desc">
               Jelajahi dan kenali tata cara menjaga lingkungan yang baik bersama
@@ -76,8 +71,8 @@
 
           <div class="bgimg-hero">
             <!-- <img src="../img/stathero-info.png" class="stat" width="314.23px" /> -->
-            <img src="../img/bghero-info3.png" class="hero" />
-            <img src="../img/bghero-info2.png" class="hero2" />
+            <img loading="lazy" src="../img/bghero-info3.webp" class="hero" />
+            <img loading="lazy" src="../img/bghero-info2.webp" class="hero2" />
           </div>
         </div>
       </div>
@@ -94,10 +89,11 @@
           <button id="prev">&lt;</button>
           <button id="next">&gt;</button>
         </div>
-        <img src="../img/bumibro 1 (1).png" id="earth" />
+        <img src="../img/bumibro 1 (1).webp" id="earth" />
       </div>
 
       <!-- info2 -->
+      <div id="pantau"></div>
       <!-- 22 -->
       <div id="info2-22" class="wrapper-info2 22 th22 active">
         <div class="wrapper-content">
@@ -152,7 +148,7 @@
           <div class="chartJenis">
             <div class="chart">
               <h3 class="title">Data Timbulan Sampah</h3>
-              <button id="tahun" class="tahun">
+              <button class="tahun">
                 2022<img src="../img/caret-down.svg" />
               </button>
               <div class="list-tahun">
@@ -273,7 +269,7 @@
           <div class="chartJenis">
             <div class="chart">
               <h3 class="title">Data Timbulan Sampah</h3>
-              <button id="tahun" class="tahun">
+              <button class="tahun">
                 2021<img src="../img/caret-down.svg" />
               </button>
               <div class="list-tahun">
@@ -394,7 +390,7 @@
           <div class="chartJenis">
             <div class="chart">
               <h3 class="title">Data Timbulan Sampah</h3>
-              <button id="tahun" class="tahun">
+              <button class="tahun">
                 2020<img src="../img/caret-down.svg" />
               </button>
               <div class="list-tahun">
@@ -515,7 +511,7 @@
           <div class="chartJenis">
             <div class="chart">
               <h3 class="title">Data Timbulan Sampah</h3>
-              <button id="tahun" class="tahun">
+              <button class="tahun">
                 2019<img src="../img/caret-down.svg" />
               </button>
               <div class="list-tahun">
@@ -636,7 +632,7 @@
           <div class="chartJenis">
             <div class="chart">
               <h3 class="title">Data Timbulan Sampah</h3>
-              <button id="tahun" class="tahun">
+              <button class="tahun">
                 2018<img src="../img/caret-down.svg" />
               </button>
               <div class="list-tahun">
@@ -716,7 +712,7 @@
         <div class="swiper-slide">
           <div class="projcard projcard-blue">
             <div class="projcard-innerbox">
-                  <img class="projcard-img" src="../img/plastik.png" />
+                  <img class="projcard-img" src="../img/plastik.webp" />
                     <div class="projcard-textbox">
                       <div class="projcard-title">Plastik</div>
                       <div class="projcard-subtitle">Rp 3000,00 - 6000,00 / KG</div>
@@ -737,7 +733,7 @@
   <div class="swiper-slide">
   <div class="projcard projcard-red">
     <div class="projcard-innerbox">
-      <img class="projcard-img" src="../img/kayu.png" />
+      <img class="projcard-img" src="../img/kayu.webp" />
       <div class="projcard-textbox">
         <div class="projcard-title">Kayu</div>
         <div class="projcard-subtitle">Rp 3000,00 - 8000,00 / KG</div>
@@ -757,7 +753,7 @@
   <div class="swiper-slide">
   <div class="projcard projcard-green">
     <div class="projcard-innerbox">
-      <img class="projcard-img" src="../img/logam.png" />
+      <img class="projcard-img" src="../img/logam.webp" />
       <div class="projcard-textbox">
         <div class="projcard-title">Logam</div>
         <div class="projcard-subtitle">Rp 6000,00 - 12000,00 / KG</div>
@@ -778,7 +774,7 @@
   <div class="swiper-slide">
   <div class="projcard projcard-customcolor" style="--projcard-color: #F5AF41;">
     <div class="projcard-innerbox">
-      <img class="projcard-img" src="../img/kertas.png" />
+      <img class="projcard-img" src="../img/kertas.webp" />
       <div class="projcard-textbox">
         <div class="projcard-title">Kertas</div>
         <div class="projcard-subtitle">Rp 2000,00 - 3000,00 / KG</div>
@@ -799,7 +795,7 @@
         </div> -->
 
       <!-- artikel -->
-      <div class="wrapper-artikel">
+      <div id="artikel" class="wrapper-artikel">
         <div class="berita">
           <div class="berita-terbaru">
             <h1 class="title"><span>Berita Terbaru</span> Kami</h1>
@@ -815,13 +811,14 @@
                   5 Kerajinan tangan yang harus kamu coba di rumah !
                 </h3>
                 <p class="desc">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Punya barang bekas di rumah ? Jangan buru - buru dibuang.
+                  Coba 5 kerajinan mudah ini, mulai dari bunga sedotan sampai
+                  vas dari bohlam bekas.
                 </p>
-                <a href="../file/artikel.html"><button>Baca Selengkapnya</button></a>
+                <a href="artikel.html?id=5-kerajinan"><button>Baca Selengkapnya</button></a>
               </div>
               <div class="image">
-                <img src="../img/img-5kerajinan.png" alt="" />
+                <img src="../img/img-5kerajinan.webp" alt="" />
               </div>
             </div>
           </div>
@@ -829,9 +826,9 @@
           <div class="berita-tren">
             <h1 class="title">Berita Yang <span>Sedang Tren</span></h1>
             <div class="wrapper-cards">
-              <div class="card" onclick="window.location.href='artikel.html'">
+              <div class="card" onclick="window.location.href='artikel.html?id=sampah-jakarta'">
                 <div class="image">
-                  <img src="../img/img-card-beritaTren.png" alt="" />
+                  <img loading="lazy" src="../img/img-card-beritaTren.webp" alt="" />
                 </div>
                 <div class="text">
                   <h3 class="title">
@@ -839,35 +836,35 @@
                     ini penyebabnya . . .
                   </h3>
                   <p class="desc">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                    do eiusmod tempor incididunt labore et dolore . . .
+                    Pada tahun 2019 Jakarta menghasilkan 7.700 ton sampah setiap
+                    hari. Jumlah tersebut terus mengalami kenaikan . . .
                   </p>
                 </div>
               </div>
-              <div class="card" onclick="window.location.href='artikel.html'">
+              <div class="card" onclick="window.location.href='artikel.html?id=prediksi-sampah'">
                 <div class="image">
-                  <img src="../img/img-card-beritaTren2.png" alt="" />
+                  <img loading="lazy" src="../img/img-card-beritaTren2.webp" alt="" />
                 </div>
                 <div class="text">
                   <h3 class="title">
                     Prediksi jumlah volume sampah Jakarta pada tahun 2023 - 2024
                   </h3>
                   <p class="desc">
-                    Menurut data Kementrian Lingkungan Hidup & Kehutanan atau (
+                    Menurut data Kementerian Lingkungan Hidup & Kehutanan atau (
                     KLHK ) jumlah sampah di Jakarta sa . . .
                   </p>
                 </div>
               </div>
-              <div class="card" onclick="window.location.href='artikel.html'">
+              <div class="card" onclick="window.location.href='artikel.html?id=penanggulangan-sampah'">
                 <div class="image">
-                  <img src="../img/img-card-beritaTren3.png" alt="" />
+                  <img loading="lazy" src="../img/img-card-beritaTren3.webp" alt="" />
                 </div>
                 <div class="text">
                   <h3 class="title">
                     Penanggulangan sampah yang dianjurkan oleh Pemerintah
                   </h3>
                   <p class="desc">
-                    Pemerintah menghimbau kepada masyarakat bahwa sanya
+                    Pemerintah menghimbau kepada masyarakat bahwasanya
                     permasalahan sampah ini adalah tanggung jaw . . .
                   </p>
                 </div>
@@ -876,7 +873,7 @@
           </div>
         </div>
 
-        <div class="topik-hangat">
+        <div id="topik" class="topik-hangat">
           <div class="top">
             <h1 class="title">Cari Topik Hangat</h1>
             <div class="filter">
@@ -891,7 +888,7 @@
           <div class="wrapper-cards">
             <div class="card-artikel daurUlang">
               <div class="image">
-                <img src="../img/img-card-topik1.png" alt="" />
+                <img loading="lazy" src="../img/img-card-topik1.webp" alt="" />
               </div>
               <h3 class="title">
                 Cara membuat bunga dari sedotan dengan mudah
@@ -900,11 +897,11 @@
                 Punya sedotan bekas di rumah ? Jangan dibuang !!. Mending dibuat
                 kerajinan untuk menambah aksesoris rumah, yuk ikuti cara. . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=bunga-sedotan">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel daurUlang">
               <div class="image">
-                <img src="../img/Rectangle 260.png" alt="" />
+                <img loading="lazy" src="../img/Rectangle 260.webp" alt="" />
               </div>
               <h3 class="title">
                 Cara membuat pot bunga dari botol plastik dengan mudah 
@@ -912,12 +909,12 @@
               <p class="desc">
                 Botol plastik cuma bisa dibuang ? Mending dibuat jadi pot bunga atau tempat pensil, mau tau caranya ? Yuk ikuti langkah - lang. . .
               </p>
-              <button href="../file/artikel.html">Baca Selengkapnya</button>
+              <a href="artikel.html?id=pot-botol">Baca Selengkapnya</a>
             </div>
 
             <div class="card-artikel daurUlang">
               <div class="image">
-                <img src="../img/Rectangle 260 (1).png" alt="" />
+                <img loading="lazy" src="../img/Rectangle 260 (1).webp" alt="" />
               </div>
               <h3 class="title">
                 Cara membuat celengan anak dari kardus dengan mudah 
@@ -925,12 +922,12 @@
               <p class="desc">
                 Mau ajarkan anak menabung dan hemat  sejak dini ? Tapi tidak punya celengan ? Mudah, yuk buat celengan dari kardus. . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=celengan-kardus">Baca Selengkapnya</a>
             </div>
 
             <div class="card-artikel sampah">
               <div class="image">
-                <img src="../img/img-card-topik1.png" alt="" />
+                <img loading="lazy" src="../img/img-card-topik1.webp" alt="" />
               </div>
               <h3 class="title">
                 cara membuat bunga dari sedotan dengan mudah
@@ -939,11 +936,11 @@
                 Punya sedotan bekas di rumah ? Jangan dibuang !!. Mending dibuat
                 kerajinan untuk menambah aksesoris rumah, yuk ikuti cara. . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=bunga-sedotan">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel event">
               <div class="image">
-                <img src="../img/Frame 163080.png" alt="" />
+                <img loading="lazy" src="../img/Frame 163080.webp" alt="" />
               </div>
               <h3 class="title">
                 Rubis Challenge
@@ -951,11 +948,11 @@
               <p class="desc">
                 Ayo kerjain misi harian dari Rubisold dan dapatkan voucher gopay senilai ratusan ribu rupiah sekarang.
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=rubis-challenge">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel event">
               <div class="image">
-                <img src="../img/Frame 163081.png" alt="" />
+                <img loading="lazy" src="../img/Frame 163081.webp" alt="" />
               </div>
               <h3 class="title">
                 Ramadhan Give
@@ -963,11 +960,11 @@
               <p class="desc">
                 Yuk ikut kerja bakti, agar membuat lingkungan tetap bersih di bulan yang suci, lalu dapatkan voucher THR
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=ramadhan-give">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel event">
               <div class="image">
-                <img src="../img/Frame 163081 (1).png" alt="" />
+                <img loading="lazy" src="../img/Frame 163081 (1).webp" alt="" />
               </div>
               <h3 class="title">
                 Rubis Store
@@ -975,38 +972,38 @@
               <p class="desc">
                 Yuk datang dan meriahkan Rubis store, dapatkan karya seni indah sesuai selera mu dengan harga terjangkau
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=rubis-store">Baca Selengkapnya</a>
             </div>
 
             <div class="card-artikel lingkungan">
               <div class="image">
-                <img src="../img/Lngkn (1).png" alt="" />
+                <img loading="lazy" src="../img/Lngkn (1).webp" alt="" />
               </div>
               <h3 class="title">
-                Warga banjar tolak pembangunan TPS 3R
+                Warga Banjar tolak pembangunan TPS 3R
               </h3>
               <p class="desc">
                 Perbekel Sembung mengakui warga Banjar Tegal menyatakan menolak pembangunan TPS 3R sejak dua bulan lalu.
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=tps-3r">Baca Selengkapnya</a>
             </div>
 
             <div class="card-artikel lingkungan">
               <div class="image">
-                <img src="../img/Lngkn (2).png" alt="" />
+                <img loading="lazy" src="../img/Lngkn (2).webp" alt="" />
               </div>
               <h3 class="title">
-                Bandung akui tangani sampah di TPST belum optimal
+                Badung akui tangani sampah di TPST belum optimal
               </h3>
               <p class="desc">
-                Bandung mengakui penanganan sampah belum optimal di TPST menjelang TPA Suwung akan ditutup pada Maret 2023.
+                Badung mengakui penanganan sampah belum optimal di TPST menjelang TPA Suwung akan ditutup pada Maret 2023.
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=tpst-badung">Baca Selengkapnya</a>
             </div>
 
             <div class="card-artikel lingkungan">
               <div class="image">
-                <img src="../img/Lngkn (3).png" alt="" />
+                <img loading="lazy" src="../img/Lngkn (3).webp" alt="" />
               </div>
               <h3 class="title">
                 Dampak bakar sampah di jabodetabek setara dengan
@@ -1014,11 +1011,11 @@
               <p class="desc">
                 Dampak bakar sampah di ruang terbuka di Jabodetabek ternyata nyaris setara dengan kebakaran hutan di Kalimantan pada 2021.
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=bakar-sampah">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel lingkungan">
               <div class="image">
-                <img src="../img/Lngkn (4).png" alt="" />
+                <img loading="lazy" src="../img/Lngkn (4).webp" alt="" />
               </div>
               <h3 class="title">
                 Ngeyel! bisa denda Rp 500 Ribu, tetap ada yang nyampah.
@@ -1026,11 +1023,11 @@
               <p class="desc">
                 Pembuang sampah di jembatan Besole ruas jalan Jogja-Solo, Ceper, Klaten, masih nekat. Meski sudah ada spanduk ancaman denda.
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=denda-nyampah">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel kerajinan">
               <div class="image">
-                <img src="../img/img-card-topik1.png" alt="" />
+                <img loading="lazy" src="../img/img-card-topik1.webp" alt="" />
               </div>
               <h3 class="title">
                 kerajinan Cara membuat bunga dari sedotan dengan mudah
@@ -1039,11 +1036,11 @@
                 Punya sedotan bekas di rumah ? Jangan dibuang !!. Mending dibuat
                 kerajinan untuk menambah aksesoris rumah, yuk ikuti cara. . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=bunga-sedotan">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel dribis">
               <div class="image">
-                <img src="../img/drbs (3).png" alt="" />
+                <img loading="lazy" src="../img/drbs (3).webp" alt="" />
               </div>
               <h3 class="title">
                 Kini anak SMA bisa daftar jadi kurir Dribis loh
@@ -1051,23 +1048,23 @@
               <p class="desc">
                 Pada tanggal 3 Januari Nasywa Zahra selaku CEO Rubisold mengatakan bahwa lowongan pekerjaan Dribis tidak memerlukan batas 17...
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=kurir-sma">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel dribis">
               <div class="image">
-                <img src="../img/drbs (1).png" alt="" />
+                <img loading="lazy" src="../img/drbs (1).webp" alt="" />
               </div>
               <h3 class="title">
                 Info loker untuk para kurir truk nih. Dribis buka lowongan untuk..
               </h3>
               <p class="desc">
-                Tak hanya motor dan sepeda kini Dribis buka lowongan untuk para kurir truk. Catat syarat pendaftaranya dan tanggal tutup sekarang.
+                Tak hanya motor dan sepeda kini Dribis buka lowongan untuk para kurir truk. Catat syarat pendaftarannya dan tanggal tutup sekarang.
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=kurir-truk">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel dribis">
               <div class="image">
-                <img src="../img/drbs (2).png" alt="" />
+                <img loading="lazy" src="../img/drbs (2).webp" alt="" />
               </div>
               <h3 class="title">
                 Rubisold buka lowongan kurir sampah ini syaratnya !
@@ -1075,12 +1072,12 @@
               <p class="desc">
                 Mulai dari bulan januari 2023 hingga akhir juli 2023 Rubisold kini buka peluang pekerjaan untuk para undergraduate !. Cek syaratnya
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=kurir-sampah">Baca Selengkapnya</a>
             </div>
 
             <div class="card-artikel daurUlang">
               <div class="image">
-                <img src="../img/Rectangle 260 (2).png" alt="" />
+                <img loading="lazy" src="../img/Rectangle 260 (2).webp" alt="" />
               </div>
               <h3 class="title">
                 Cara membuat rumah - rumahan dari koran dengan mudah 
@@ -1088,12 +1085,12 @@
               <p class="desc">
                 Si kecil dapat tugas untuk membuat kerajinan ? Tapi bingung mau buat apa ? Dibuat jadi rumah - rumahan aja, yuk ikuti. . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=rumah-koran">Baca Selengkapnya</a>
             </div>
 
             <div class="card-artikel sampah">
               <div class="image">
-                <img src="../img/img-card-topik1.png" alt="" />
+                <img loading="lazy" src="../img/img-card-topik1.webp" alt="" />
               </div>
               <h3 class="title">
                 sampah cara membuat bunga dari sedotan dengan mudah
@@ -1102,11 +1099,11 @@
                 Punya sedotan bekas di rumah ? Jangan dibuang !!. Mending dibuat
                 kerajinan untuk menambah aksesoris rumah, yuk ikuti cara. . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=bunga-sedotan">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel event">
               <div class="image">
-                <img src="../img/Frame 163080 (1).png" alt="" />
+                <img loading="lazy" src="../img/Frame 163080 (1).webp" alt="" />
               </div>
               <h3 class="title">
                 Voucher 3.3
@@ -1114,11 +1111,11 @@
               <p class="desc">
                 Ikuti Event ini dan dapatkan voucher keberuntungan mu secara gratis untuk gandakan koin dari hasil penjualan mu
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=voucher-33">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel rubisold">
               <div class="image">
-                <img src="../img/img-card-topik1.png" alt="" />
+                <img loading="lazy" src="../img/img-card-topik1.webp" alt="" />
               </div>
               <h3 class="title">
                 rubisold Cara membuat bunga dari sedotan dengan mudah
@@ -1127,11 +1124,11 @@
                 Punya sedotan bekas di rumah ? Jangan dibuang !!. Mending dibuat
                 kerajinan untuk menambah aksesoris rumah, yuk ikuti cara. . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=bunga-sedotan">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel kerajinan">
               <div class="image">
-                <img src="../img/img-card-topik1.png" alt="" />
+                <img loading="lazy" src="../img/img-card-topik1.webp" alt="" />
               </div>
               <h3 class="title">
                 kerajinan Cara membuat bunga dari sedotan dengan mudah
@@ -1140,24 +1137,24 @@
                 Punya sedotan bekas di rumah ? Jangan dibuang !!. Mending dibuat
                 kerajinan untuk menambah aksesoris rumah, yuk ikuti cara. . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=bunga-sedotan">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel dribis">
               <div class="image">
-                <img src="../img/Rectangle 260 (3).png" alt="" />
+                <img loading="lazy" src="../img/Rectangle 260 (3).webp" alt="" />
               </div>
               <h3 class="title">
                 Dribis buka lowongan untuk para kurir sepeda.
               </h3>
               <p class="desc">
-                Gak perlu motor !!. Kamu hanya perlu siapkan sepeda untuk mendaftra menjadi kurir Dribis. Nikmati penghasilan tambahan tanpa..
+                Gak perlu motor !!. Kamu hanya perlu siapkan sepeda untuk mendaftar menjadi kurir Dribis. Nikmati penghasilan tambahan tanpa..
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=kurir-sepeda">Baca Selengkapnya</a>
             </div>
             <!-- diy -->
             <div class="card-artikel diy">
               <div class="image">
-                <img src="../img/Rectangle 260 (4).png" alt="" />
+                <img loading="lazy" src="../img/Rectangle 260 (4).webp" alt="" />
               </div>
               <h3 class="title">
                 Top 20 DIY Botol Plastik termudah untuk dibuat di rumah
@@ -1165,11 +1162,11 @@
               <p class="desc">
                 Daripada dibuang, kamu bisa mengolah botol plastik menjadi barang yang bakal berguna. Bahkan, untuk membuat DIY ini hanya perlu ...
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=diy-botol">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel diy">
               <div class="image">
-                <img src="../img/Rectangle 260 (5).png" alt="" />
+                <img loading="lazy" src="../img/Rectangle 260 (5).webp" alt="" />
               </div>
               <h3 class="title">
                 Punya kain bekas ? Jangan dibuang ternyata bisa bernilai lo
@@ -1177,11 +1174,11 @@
               <p class="desc">
                 Kain perca adalah salah satu bahan kerajinan tangan yang paling mudah didapat. Banyak sekali contoh benda yang bisa dibuat dari . . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=kain-perca">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel diy">
               <div class="image">
-                <img src="../img/Rectangle 260 (6).png" alt="" />
+                <img loading="lazy" src="../img/Rectangle 260 (6).webp" alt="" />
               </div>
               <h3 class="title">
                 15 Craft Cantik & Berguna yang Cuma Berbahan Kertas Koran!
@@ -1189,11 +1186,11 @@
               <p class="desc">
                 Hampir bisa dipastikan kita pasti punya koran, tabloid, atau majalah bekas di dalam rumah. Sayangnya setelah selesai dibaca . . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=craft-koran">Baca Selengkapnya</a>
             </div>
             <div class="card-artikel diy">
               <div class="image">
-                <img src="../img/Rectangle 260 (7).png" alt="" />
+                <img loading="lazy" src="../img/Rectangle 260 (7).webp" alt="" />
               </div>
               <h3 class="title">
                 17 Cara kreatif memanfaatkan kaleng susu bekas untuk hiasan.
@@ -1201,22 +1198,21 @@
               <p class="desc">
                 Untuk mendapatkan hiasan rumah cantik tidak selalu butuh modal besar. Tapi sebagai gantinya, kamu bisa menggunakan kaleng . . .
               </p>
-              <button>Baca Selengkapnya</button>
+              <a href="artikel.html?id=kaleng-susu">Baca Selengkapnya</a>
             </div>
           </div>
-
-        
+        </div>
       </div>
 
       <!-- start footer -->
-      <footer style="width: unset; right: 0;">
+      <footer>
         <div class="container__footer">
           <div class="box__footer">
             <div class="logo">
-              <img src="../img/logoo.svg" alt="" />
+              <img src="../img/logoo.svg" alt="Rubisold" />
             </div>
             <div class="terms">
-              <p>Aplikasi layanan bank sampah nomer satu di Indonesia.</p>
+              <p>Aplikasi layanan bank sampah nomor satu di Indonesia.</p>
               <br />
               <p>© Copyright Rubisold 2023</p>
             </div>
@@ -1224,26 +1220,26 @@
           <div class="box__footer">
             <h2>Informasi</h2>
             <hr />
-            <a href="#">Layanan</a>
-            <a href="#">Tentang Kami</a>
-            <a href="#">Unduh</a>
-            <a href="#">Pantau Sampah</a>
+            <a href="index.html#layanan">Layanan</a>
+            <a href="index.html#tentang">Tentang Kami</a>
+            <a href="downloadpage.html">Unduh</a>
+            <a href="infopage.html#pantau">Pantau Sampah</a>
           </div>
 
           <div class="box__footer">
             <h2>Lainnya</h2>
             <hr />
-            <a href="#">Jenis Sampah</a>
-            <a href="#">Artikel</a>
-            <a href="#">Event Kami</a>
+            <a href="infopage.html#jenis-sampah">Jenis Sampah</a>
+            <a href="infopage.html#artikel">Artikel</a>
+            <a href="infopage.html#event">Event Kami</a>
           </div>
 
           <div class="footer-col">
             <h2 class="title-medsos">Media Sosial</h2>
             <hr class="hr-footer" />
             <div class="social-links">
-              <a href="https://www.instagram.com/rubisold_/" target="_blank"><i class="fab fa-instagram"></i></a>
-              <a href="https://www.youtube.com/@aplikasirubisold" target="_blank"><i class="fab fa-youtube"></i></a>
+              <a href="https://www.instagram.com/rubisold_/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.youtube.com/@aplikasirubisold" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
             </div>
           </div>
         </div>
@@ -1252,14 +1248,5 @@
       
     </div>
 
-    <!-- swiper slider -->
-     <script src="https://cdnjs.cloudflare.com/ajax/libs/Clamp.js/0.5.1/clamp.min.js"></script>
-          <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
-          <script>
-            document.querySelectorAll(".projcard-description").forEach(function(box) {
-  $clamp(box, {clamp: 6});
-});
-          </script>
-          <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
   </body>
 </html>

@@ -405,3 +405,9 @@
     font-size: 14px;
   }
 }
+
+@media screen and (max-width: 800px) {
+  .wrapper-hero{
+    min-height: 100vh;
+  }
+}

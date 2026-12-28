@@ -6,7 +6,6 @@
 
 .container {
   width: 100%;
-  height: 300vh;
 }
 
 /* menu */
@@ -148,7 +147,7 @@
 /* hero */
 .wrapper-hero {
   position: relative;
-  background-image: url(../img/background-hero.png);
+  background-image: url(../img/background-hero.webp);
   width: 100%;
   max-width: 1800px;
   margin: auto;
@@ -1325,6 +1324,9 @@
     padding: 8rem 3rem;
     gap: 2rem;
   }
+  .wrapper-layanan2 .image {
+    margin-left: 0;
+  }
   .wrapper-layanan2 .image img {
     width: 100%;
   }
@@ -1376,7 +1378,6 @@
 .wrapper-testie {
   position: relative;
   width: 100%;
-  height: 200hv;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1567,7 +1568,7 @@
   padding: 12px;
   color: #000;
   margin-bottom: 20px;
-  border-color: #b3b2b2;
+  border: 1px solid #b3b2b2;
   border-radius: 10px;
 }
 
@@ -1579,7 +1580,7 @@
   padding: 12px;
   color: #000;
   margin-bottom: 20px;
-  border-color: #b3b2b2;
+  border: 1px solid #b3b2b2;
   border-radius: 10px;
 }
 
@@ -1597,6 +1598,15 @@
   transition: 0.3s linear;
 }
 
+.wrapper-contactus .form-info {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.wrapper-contactus .form-info a {
+  color: #33c042;
+}
+
 .wrapper-contactus .btn:hover {
   background-color: transparent;
   color: #33c042;
@@ -1606,11 +1616,6 @@
   .contact-page {
     max-width: 800px;
   }
-  h2 {
-    font-size: 40px;
-    margin-bottom: 40px;
-  }
-
   .contact-info,
   .contact-form {
     flex: 100%;
@@ -1785,3 +1790,20 @@ footer {
   }
 }
 /* end footer */
+
+/* angka pengguna di HP: ditumpuk supaya terbaca */
+@media screen and (max-width: 600px) {
+  .wrapper-divider1 .wrapper-content {
+    flex-direction: column;
+    padding: 1.25rem 1.5rem;
+    font-size: 14px;
+  }
+  .wrapper-divider1 .pengguna,
+  .wrapper-divider1 .kecamatan,
+  .wrapper-divider1 .provinsi {
+    padding: 0 0.75rem;
+  }
+  .wrapper-divider1 .right h3 {
+    font-size: 20px;
+  }
+}

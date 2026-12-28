@@ -1,50 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="icon" href="../img/logo-circle.ico" type="image/x-icon" />
-    <title>Responsive Video Playlist Tutorial</title>
+    <title>Galeri Video</title>
 
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
     <!-- custom css file link  -->
     <link rel="stylesheet" href="../css/gallery.css" />
   </head>
   <body>
-    <img src="../img/caret-left.svg" class="back" onclick="window.location.href='index.html'" />
+    <a href="index.html"><img src="../img/caret-left.svg" class="back" alt="Kembali" /></a>
     <div class="title-gallery">
       <h2>About Rubisold</h2>
     </div>
     <div class="container">
       <div class="main-video-container">
-        <video src="../video/rubis.mp4" loop controls class="main-video"></video>
+        <video src="../video/rubis-web.mp4" poster="../img/video-1.webp" preload="none" loop controls class="main-video"></video>
         <h3 class="main-vid-title">Rubisold Pengenalan</h3>
       </div>
 
       <div class="video-list-container">
         <div class="list active">
-          <video src="../video/rubis.mp4" class="list-video"></video>
+          <video src="../video/rubis-web.mp4" class="list-video" poster="../img/video-1.webp" preload="none" muted></video>
           <h3 class="list-title">Rubisold Pengenalan</h3>
         </div>
 
         <div class="list">
-          <video src="../video/Wawancara bersama Pak Nana tentang _Pentingnya Sampah Bagi Kehidupan Sehari hari_.mp4" class="list-video"></video>
+          <video src="../video/Wawancara bersama Pak Nana tentang _Pentingnya Sampah Bagi Kehidupan Sehari hari_.mp4" class="list-video" poster="../img/video-2.webp" preload="none" muted></video>
           <h3 class="list-title">Wawancara Bersama Pak Nana</h3>
         </div>
 
         <div class="list">
-          <video src="../video/PENGGUNAAN APLIKASI RUBISOLD - DEMO.mp4" class="list-video"></video>
+          <video src="../video/PENGGUNAAN APLIKASI RUBISOLD - DEMO.mp4" class="list-video" poster="../img/video-3.webp" preload="none" muted></video>
           <h3 class="list-title">Penggunaan Aplikasi Rubisold</h3>
         </div>
 
         <div class="list">
-          <video src="../video/Interview bersama Pengepul.mp4" class="list-video"></video>
+          <video src="../video/Interview bersama Pengepul.mp4" class="list-video" poster="../img/video-4.webp" preload="none" muted></video>
           <h3 class="list-title">Interview Bersama Pengepul</h3>
         </div>
 
         <div class="list">
-          <video src="../video/videoplayback.mp4" class="list-video"></video>
-          <h3 class="list-title">Wawancara Dengan Pak dedi</h3>
+          <video src="../video/videoplayback.mp4" class="list-video" poster="../img/video-5.webp" preload="none" muted></video>
+          <h3 class="list-title">Wawancara Dengan Pak Dedi</h3>
         </div>
       </div>
     </div>
