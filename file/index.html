@@ -1,463 +1,263 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta
-      name="viewport"
-      content="width=device-width, init
-    ial-scale=1.0"
-    />
-    <title>Beranda</title>
-    <link  rel="icon" href="../img/logo-circle.ico" type="image/x-icon"/>
-    <link rel="stylesheet" href="../css/homepage.css" />
-    <!-- Link Swiper's CSS -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
-    />
-    <!-- end Swiper's CSS -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubisold, ubah sampah jadi uang</title>
+    <meta name="description" content="Aplikasi bank sampah yang membantu kamu mengubah sampah di rumah menjadi uang." />
+    <link rel="icon" href="../img/logo-circle.ico" type="image/x-icon" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/homepage.css" />
     <script src="../script/script.js" defer></script>
+    <script src="../script/beranda.js" defer></script>
   </head>
   <body>
-    <div class="container">
-      <nav class="wrapper-menu" id="wrapper-menu">
-        <div class="fix-menu">
-          <div class="toggle-menu">
-            <img src="../img/menu.svg" class="hamburger active" />
-            <img src="../img/close.svg" class="close" />
-          </div>
-          <div class="logo">
-            <img
-              onclick="document.location.href='index.html'"
-              src="../img/logo.png"
-              class="desk"
-            />
-            <img
-              onclick="document.location.href='index.html'"
-              src="../img/logo.svg"
-              class="mobile"
-            />
-          </div>
-        </div>
-
-        <div class="menu">
-          <a class="active" href="index.html"
-            ><img src="../img/house-active.svg" class="icon-menu" />Beranda</a
-          >
-          <a href="infopage.html"
-            ><img src="../img/info.svg" class="icon-menu" />Informasi</a
-          >
-          <a href="downloadpage.html"
-            ><img src="../img/download-simple.svg" class="icon-menu" />Unduh
-            Aplikasi
-          </a>
-        </div>
-        <div class="bg-menu"></div>
-      </nav>
-
-      <!-- hero -->
-      <div class="wrapper-hero">
-        <img src="../img/cloud-hero.png" class="cloud" />
-        <img src="../img/kota-hero.png" class="kota" />
-        <div class="cta">
-          <h1 class="title">
-            Manfaatkan <span class="sampah">Sampah</span><br />Dapatkan
-            <span class="keuntungan">Keuntungan</span>
-          </h1>
-          <p class="desc">
-            Ubah sampah dirumahmu<br />menjadi uang dengan <span>RUBI</span>SOLD
-          </p>
-          <button onclick="window.location.href='infopage.html'">Jelajahi<img src="../img/arrow-right.svg" /></button>
-        </div>
+    <a class="lewati" href="#isi">Lewati ke isi</a>
+    <header class="menu-atas">
+      <div class="wadah">
+        <a class="logo" href="index.html"><img src="../img/logoo.svg" alt="Rubisold, ke beranda" width="148" height="38" /></a>
+        <button class="buka-menu" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+        <nav id="menu" aria-label="Menu utama">
+          <a href="index.html" aria-current="page">Beranda</a>
+          <a href="infopage.html">Informasi</a>
+          <a href="gallery.html">Video</a>
+          <a class="tombol" href="downloadpage.html">Unduh Aplikasi</a>
+        </nav>
       </div>
+    </header>
 
-      <!-- start about -->
-      <div class="wrapper-about">
-        <div class="background-container">
-          <div class="bg-1"></div>
-          <div class="bg-2"></div>
+    <main id="isi">
+      <section class="hero">
+        <div class="taman">
+          <img class="awan" style="top: 9%" src="../img/awan.svg" alt="" />
+          <img class="awan" style="top: 26%" src="../img/awan.svg" alt="" />
+          <div class="kota"></div>
+          <img class="bukit" src="../img/tepi-bukit.svg" alt="" />
+          <img class="pohon" src="../img/pohon.svg" alt="" />
+          <div class="bayang"></div>
+          <img class="orang" src="../img/hero-orang.webp" alt="Dua orang membawa sampah pilahan ke tong daur ulang" width="644" height="1026" fetchpriority="high" />
+          <button class="sampah" type="button" style="left:46%;bottom:16%" data-nama="plastik" data-harga="3000" aria-label="Buang botol plastik ke tong"><svg viewBox="0 0 84 96" aria-hidden="true"><path d="M34 6h16v10l8 14v54q0 8-8 8H34q-8 0-8-8V30l8-14z" fill="#9adcf0"/><path d="M33 2h18v9H33z" fill="#ff695f"/><path d="M26 44h32v22H26z" fill="#fff"/><path d="M26 50h32v5H26z" fill="#34bfe0"/><path d="M32 28v-6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></button>
+          <button class="sampah" type="button" style="left:55%;bottom:5%" data-nama="logam" data-harga="6000" aria-label="Buang kaleng ke tong"><svg viewBox="0 0 84 96" aria-hidden="true"><g transform="rotate(68 42 50)"><path d="M22 18h40v66H22z" fill="#ff695f"/><ellipse cx="42" cy="84" rx="20" ry="7" fill="#c9433a"/><ellipse cx="42" cy="18" rx="20" ry="7" fill="#dfe7ea"/><ellipse cx="42" cy="18" rx="9" ry="3" fill="#8fa3aa"/><path d="M22 40q20 16 40 0v18q-20 16-40 0z" fill="#fff"/></g></svg></button>
+          <button class="sampah" type="button" style="left:36%;bottom:6%" data-nama="kertas" data-harga="2000" aria-label="Buang koran ke tong"><svg viewBox="0 0 84 96" aria-hidden="true"><path d="M6 40l58-14 14 40-58 16z" fill="#fff"/><path d="M6 40l58-14 3 8L9 49z" fill="#4c6354"/><path d="M14 56l24-6M17 64l24-6M20 72l24-6" stroke="#a9b8ae" stroke-width="3.5"/><path d="M46 48l20-5 5 15-20 5z" fill="#ffab24"/></svg></button>
+          <button class="sampah" type="button" style="left:24%;bottom:12%" data-nama="kayu" data-harga="3000" aria-label="Buang papan kayu ke tong"><svg viewBox="0 0 84 96" aria-hidden="true"><path d="M4 56l70-20 6 14-70 22z" fill="#c98548"/><path d="M4 56l6 16 4-1-6-16z" fill="#8a5426"/><path d="M8 34l66 24-5 13L4 48z" fill="#e0a062"/><path d="M20 42l22 8M40 56l18 6" stroke="#b87437" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="45" r="2.4" fill="#6b4320"/><circle cx="66" cy="63" r="2.4" fill="#6b4320"/></svg></button>
+          <img class="semak" src="../img/semak.svg" alt="" />
         </div>
-        <div class="about-container">
-          <div class="image-container">
-            <img src="../img/rubisposter.png" alt="" />
-          </div>
-
-          <div class="text-container">
-            <h1>Apa Itu <spam style="color: #25dd4d">Rubisold ?</spam></h1>
-            <p>
-              Aplikasi Rubisold adalah aplikasi yang membantu masyarakat untuk
-              memanfaatkan sampah menjadi uang. Dan memberikan peluang pekerjaan
-              untuk mereka yang tidak memiliki pendidikan tinggi
-            </p>
-            <a href="gallery.html">Lihat Video Pengenalan</a>
-          </div>
-        </div>
-      </div>
-      <!-- end about -->
-
-      <div class="wrapper-divider1">
-        <img class="bg-divider" src="../img/bg-divider1.png" />
-        <div class="wrapper-content">
-          <div class="left">
-            <p>Telah Digunakan Lebih Dari<br />100K+ Pengguna Di Indonesia</p>
-          </div>
-          <div class="right">
-            <div class="pengguna">
-              <h3>100K+</h3>
-              <p>Pengguna</p>
-            </div>
-            <div class="kecamatan">
-              <h3>1.8K+</h3>
-              <p>Kecamatan</p>
-            </div>
-            <div class="provinsi">
-              <h3>5</h3>
-              <p>Provinsi</p>
-            </div>
+        <div class="wadah hero-teks">
+          <h1>Manfaatkan sampah, dapatkan keuntungan</h1>
+          <p class="ket">Ubah sampah di rumahmu menjadi uang dengan Rubisold.</p>
+          <a class="tombol" href="#layanan">Hitung sampahmu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+          <div class="dompet" role="status">
+            <b id="saldo">Rp0</b>
+            <span id="saldo-ket">Klik sampah di taman untuk membuangnya ke tong.</span>
           </div>
         </div>
-      </div>
+      </section>
 
-      <div class="wrapper-layanan1">
-        <img src="../img/cloud-layanan1.png" class="cloud-layanan" />
-        <div class="image">
-          <img src="../img/orang-layanan1.png" />
-        </div>
-        <div class="content">
-          <h3 class="title">
-            Fitur <span>Bank Sampah</span> Simple, Cepat, Dan Mudah Digunakan!
-          </h3>
-          <p class="desc">
-            Kamu dapat dengan mudah mengakses Bank Sampah dari ponsel genggam.
-            Pesan kurir kurang dari satu menit dan mereka akan menjemput sampah
-            anda
-          </p>
-          <button onclick="window.location.href='downloadpage.html'">Unduh Sekarang<img src="../img/icon-download.svg" /></button>
-        </div>
-      </div>
-
-      <!-- divider2 -->
-      <div class="wrapper-divider2">
-        <img class="bg-divider" src="../img/bg-divider1.png" />
-      </div>
-
-      <!-- unique selling point -->
-      <div class="wrapper-usp">
-        <img src="../img/cloud-usp.png" class="cloud-usp" />
-        <div class="quote">
-          <img src="../img/quote-mark.svg" />
-        </div>
-        <div class="usp-section">
-          <div class="header">
-            <h1 class="title">Apasih Kelebihan dari <span>Rubi</span>sold?</h1>
-            <p>Berikut kelebihan rubisold</p>
-          </div>
-
-          <div class="content">
-            <div class="lapangan">
-              <div class="image">
-                <img src="../img/icon-lapangan.png" class="icon" />
-                <img src="../img/arrow1.png" class="arrow" />
-              </div>
-              <h3 class="title">Lapangan Pekerjaan</h3>
-              <p class="desc">
-                Kami membuka lapangan pekerjaan untuk siapapun terutama para
-                remaja undergraduate
-              </p>
-            </div>
-
-            <div class="market">
-              <div class="image">
-                <img src="../img/icon-market.png" class="icon" />
-                <img src="../img/arrow2.png" class="arrow" />
-              </div>
-              <h3 class="title">Market Place</h3>
-              <p class="desc">
-                Kami menyediakan fitur marketplace agar pengguna dapat membeli
-                bahan mentah dengan mudah
-              </p>
-            </div>
-
-            <div class="mudah">
-              <div class="image">
-                <img src="../img/icon-mudah.png" class="icon" />
-              </div>
-              <h3 class="title">Mudah Digunakan</h3>
-              <p class="desc">
-                Kami menyediakan kemudahan dalam pemakaian aplikasi maupun
-                website kami
-              </p>
+      <section id="tentang" class="bagian">
+        <div class="wadah">
+          <div class="tentang">
+            <button class="putar" id="putar" type="button">
+              <img src="../img/rubisposter.webp" alt="" loading="lazy" width="1080" height="1080" />
+              <span><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#ffab24"/><path d="M16 12l13 8-13 8z" fill="#14301d"/></svg>Putar video pengenalan</span>
+            </button>
+            <div>
+              <h2>Apa itu Rubisold?</h2>
+              <p>Rubisold adalah aplikasi yang membantu masyarakat memanfaatkan sampah menjadi uang, sekaligus membuka peluang kerja untuk mereka yang tidak memiliki pendidikan tinggi.</p>
+              <p>Kamu bisa mengakses bank sampah langsung dari ponsel. Pesan kurir kurang dari satu menit, dan mereka yang akan menjemput sampahmu.</p>
             </div>
           </div>
+          <dl class="angka">
+            <div><dt>Pengguna</dt><dd>100K+</dd></div>
+            <div><dt>Kecamatan</dt><dd>1.8K+</dd></div>
+            <div><dt>Provinsi</dt><dd>5</dd></div>
+          </dl>
         </div>
-      </div>
+      </section>
 
-      <!-- Start Layanan 2 -->
-      <div class="wrapper-layanan2">
-        <img src="../img/cloud-layanan2.png" class="cloud-layanan2" />
-        <div class="content">
-          <h3 class="title">
-            Bingung Cari Kerjaan ? </br>Yuk Daftar Jadi Kurir Kami !
-          </h3>
-          <p class="desc">
-            Kami membuka lapangan pekerjaan untuk para masyarakat dengan latar pendidikan rendah. Cukup dengan mengunduh aplikasi <span>DRIBIS</span> dan lengkapi berkas kamu tunggu verifikasi paling lambat 3 hari. 
-          </p>
-          <button onclick="window.location.href='downloadpage.html'">Unduh Sekarang<img src="../img/icon-download.svg" /></button>
-        </div>
-        <div class="image">
-          <img src="../img/orang-layanan2.png" />
-        </div>
-      </div>
-      <!-- End Layanan 2 -->
-
-      <!-- Start Slider -->
-
-      <div class="wrapper-testie">
-        <h1 class="title-testie">
-          <span> Masih Ragu Dengan Kami ?</span> Yuk Lihat Apa Kata Mereka !
-        </h1>
-
-        <p class="sub-title">
-          Aplikasi kami telah berjalan di Indonesia selama 1 tahun serta telah
-          berhasil menciptakan banyak prestasi dan telah menerima dukungan dari
-          berbagai kalangan masyarakat di Indonesia
-        </p>
-
-        <section class="swiper mySwiper">
-          <div class="swiper-wrapper">
-            <div class="card swiper-slide">
-              <div class="card__image">
-                <img src="../img/firda.png" alt="card image" />
+      <section id="layanan" class="bagian hitung">
+        <div class="wadah">
+          <h2>Sampahmu bisa jadi berapa?</h2>
+          <p class="pengantar">Pilih jenis sampahnya, geser beratnya. Kurir yang menjemput menyesuaikan sendiri.</p>
+          <div class="hitung-isi">
+            <div>
+              <div class="bahan" role="group" aria-label="Jenis sampah">
+              <button type="button" data-bahan="plastik" aria-pressed="true"><img src="../img/plastik-kecil.webp" alt="" loading="lazy" width="400" height="267" /><span>Plastik</span></button>
+              <button type="button" data-bahan="kertas" aria-pressed="false"><img src="../img/kertas-kecil.webp" alt="" loading="lazy" width="400" height="267" /><span>Kertas</span></button>
+              <button type="button" data-bahan="kayu" aria-pressed="false"><img src="../img/kayu-kecil.webp" alt="" loading="lazy" width="400" height="267" /><span>Kayu</span></button>
+              <button type="button" data-bahan="logam" aria-pressed="false"><img src="../img/logam-kecil.webp" alt="" loading="lazy" width="400" height="267" /><span>Logam</span></button>
               </div>
-
-              <div class="card__content">
-                <span class="card__title">Firda Rista Satriani </span>
-                <span class="card__name">Mahasiswi Asal Jakarta</span>
-                <p class="card__text">
-                  Saya sebagai Mahasiswi merasa sangat terbantu, karena uang
-                  yang dihasilkan dari pengelolaan botol plastik di aplikasi
-                  Rubisold dapat membantu menjalankan program organisasi di
-                  kampus saya.
-                </p>
+              <div class="berat">
+                <label for="berat">Berat <output id="berat-angka" for="berat">4 kg</output></label>
+                <input type="range" id="berat" min="1" max="30" value="4" />
               </div>
             </div>
-
-            <div class="card swiper-slide">
-              <div class="card__image">
-                <img src="../img/reyzen.png" alt="card image" />
+            <div class="hasil">
+              <div class="hasil-atas" aria-live="polite">
+                <p id="hasil-judul">4 kg plastik bisa jadi</p>
+                <p class="hasil-harga" id="hasil-harga">Rp12.000 – Rp24.000</p>
               </div>
-
-              <div class="card__content">
-                <span class="card__title">Reyzend Alfachri</span>
-                <span class="card__name">Guru Asal Yogyakarta</span>
-                <p class="card__text">
-                  Kula minangka guru , kula rumaos bingah menawi saged
-                  ngetrapaken aplikasi menika wonten ing sekolahan ingkang kula
-                  ndhidhik, amargi saged mbiyantu ndhidhik siswa lan nambahi
-                  keuangan sekolah.
-                </p>
+              <div class="jalan">
+                <svg id="kurir-sepeda" viewBox="0 0 220 130" aria-hidden="true"><path d="M52 102L84 62h62L112 102zM84 62l28 40M146 62l20 40M146 62l-4-16h14" fill="none" stroke="#1a7f30" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M76 58h20" stroke="#14301d" stroke-width="6" stroke-linecap="round"/><path d="M22 28h42v38H22z" fill="#ffab24"/><path d="M22 28h42v9H22z" fill="#e08e0b"/><path d="M36 48h14M43 48v10" stroke="#fff" stroke-width="3"/><path d="M30 68h40" stroke="#14301d" stroke-width="4"/><g class="roda"><circle cx="52" cy="102" r="25" fill="none" stroke="#14301d" stroke-width="5"/><path d="M52 78v48M28 102h48M35 85l34 34M69 85l-34 34" stroke="#8fa698" stroke-width="1.6"/><circle cx="52" cy="102" r="4" fill="#14301d"/></g><g class="roda"><circle cx="166" cy="102" r="25" fill="none" stroke="#14301d" stroke-width="5"/><path d="M166 78v48M142 102h48M149 85l34 34M183 85l-34 34" stroke="#8fa698" stroke-width="1.6"/><circle cx="166" cy="102" r="4" fill="#14301d"/></g><path d="M94 54q22 6 22 24l-6 26" fill="none" stroke="#2b3a4d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 108h16" stroke="#14301d" stroke-width="7" stroke-linecap="round"/><g transform="translate(94 58) rotate(12)"><path d="M-13 0q-4-34 12-38 18 0 16 38z" fill="#33c042"/><path d="M4-28q12 14 30 14" fill="none" stroke="#1a7f30" stroke-width="9" stroke-linecap="round"/><circle cx="37" cy="-14" r="5" fill="#e99a6a"/><path d="M-1-46h9v10h-9z" fill="#d98556"/><circle cx="5" cy="-53" r="11" fill="#e99a6a"/><path d="M-7-54a12 12 0 0 1 23-4l8 3-2 3H-7z" fill="#e0483d"/></g></svg>
+                <svg id="kurir-motor" viewBox="0 0 220 130" aria-hidden="true" hidden><path d="M14 22h58v48H14z" fill="#ffab24"/><path d="M14 22h58v10H14z" fill="#e08e0b"/><path d="M34 46h18M43 46v12" stroke="#fff" stroke-width="3.5"/><path d="M28 74h72l10 26h28l20-50h12l12 46-10 8H40q-18-6-12-30z" fill="#33c042"/><path d="M62 70h44q4 10-6 10H62z" fill="#14301d"/><path d="M160 50l-8-16h-10" fill="none" stroke="#14301d" stroke-width="5" stroke-linecap="round"/><circle cx="172" cy="60" r="6" fill="#fff3c4"/><g class="roda"><circle cx="48" cy="109" r="19" fill="#14301d"/><circle cx="48" cy="109" r="8.6" fill="#d6e4d9"/><path d="M48 101.4v15.2M40.4 109h15.2" stroke="#4c6354" stroke-width="2.5"/></g><g class="roda"><circle cx="178" cy="109" r="19" fill="#14301d"/><circle cx="178" cy="109" r="8.6" fill="#d6e4d9"/><path d="M178 101.4v15.2M170.4 109h15.2" stroke="#4c6354" stroke-width="2.5"/></g><path d="M92 66q34-2 34 14l-2 22" fill="none" stroke="#2b3a4d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 106h18" stroke="#14301d" stroke-width="7" stroke-linecap="round"/><g transform="translate(94 68) rotate(4)"><path d="M-13 0q-4-34 12-38 18 0 16 38z" fill="#33c042"/><path d="M4-28q12 14 30 14" fill="none" stroke="#1a7f30" stroke-width="9" stroke-linecap="round"/><circle cx="37" cy="-14" r="5" fill="#e99a6a"/><path d="M-1-46h9v10h-9z" fill="#d98556"/><circle cx="5" cy="-53" r="11" fill="#e99a6a"/><path d="M-7-54a12 12 0 0 1 23-4l8 3-2 3H-7z" fill="#e0483d"/></g></svg>
+                <svg id="kurir-truk" viewBox="0 0 220 130" aria-hidden="true" hidden><circle cx="40" cy="34" r="13" fill="#5fa982"/><circle cx="64" cy="28" r="17" fill="#ffab24"/><circle cx="92" cy="34" r="14" fill="#34bfe0"/><path d="M106 20l16 14-10 12z" fill="#ff695f"/><path d="M8 40h124v62H8z" fill="#1a7f30"/><path d="M8 40h124v8H8z" fill="#12501f"/><path d="M30 54v42M54 54v42M78 54v42M102 54v42" stroke="#12501f" stroke-width="3"/><path d="M136 30h34q8 0 12 10l10 26 18 6q4 2 4 8v22H136z" fill="#33c042"/><path d="M146 40h22q5 0 7 6l8 20h-37z" fill="#d7f1fb"/><path d="M4 100h212v8H4z" fill="#14301d"/><path d="M146 76h14" stroke="#12501f" stroke-width="4" stroke-linecap="round"/><circle cx="210" cy="84" r="5" fill="#fff3c4"/><circle cx="160" cy="58" r="9" fill="#e99a6a"/><path d="M150 57a10 10 0 0 1 19-4l6 3z" fill="#e0483d"/><g class="roda"><circle cx="42" cy="108" r="20" fill="#14301d"/><circle cx="42" cy="108" r="9.0" fill="#d6e4d9"/><path d="M42 100.0v16.0M34.0 108h16.0" stroke="#4c6354" stroke-width="2.5"/></g><g class="roda"><circle cx="176" cy="108" r="20" fill="#14301d"/><circle cx="176" cy="108" r="9.0" fill="#d6e4d9"/><path d="M176 100.0v16.0M168.0 108h16.0" stroke="#4c6354" stroke-width="2.5"/></g></svg>
               </div>
-            </div>
-
-            <div class="card swiper-slide">
-              <div class="card__image">
-                <img src="../img/hartati.png" alt="card image" />
-              </div>
-
-              <div class="card__content">
-                <span class="card__title"> Hartati Wijayanti</span>
-                <span class="card__name">Ibu Rumah Tangga Asal Sukabumi</span>
-                <p class="card__text">
-                  Kuring salaku ibu Rumah Tangga,manggihan eta pohara mantuan ku
-                  Aplikasi Rubisold sabab bisa matuan ekonomi.
-                </p>
-              </div>
-            </div>
-
-            <div class="card swiper-slide">
-              <div class="card__image">
-                <img src="../img/dedi.png" alt="card image" />
-              </div>
-
-              <div class="card__content">
-                <span class="card__title">Pak Dedi</span>
-                <span class="card__name">Penggerak Komunitas Jumat Berkah</span>
-                <p class="card__text">
-                  Saya selaku Komunitas RW.09 mempunyai program pengelolaan
-                  sampah limbah. Dengan aplikasi Rubisold, saya merasa terbantu
-                  dalam menjalankan program ini
-                </p>
-              </div>
-            </div>
-
-            <div class="card swiper-slide">
-              <div class="card__image">
-                <img src="../img/paknana.png" alt="card image" />
-              </div>
-
-              <div class="card__content">
-                <span class="card__title">Bapak Nana</span>
-                <span class="card__name">Pengepul Asal Jakarta</span>
-                <p class="card__text">
-                  Sangat merasa terbantu dengan adanya aplikasi Rubisold
-                  ini,karena kita yang mengumpulkan sampah limbah merasa tidak
-                  sia sia dan dapat membantu ekonomi warga.
-                </p>
+              <div class="kurir-ket">
+                <h3 id="kurir-nama">Dijemput Kurir Sepeda</h3>
+                <p id="kurir-ket">Untuk sampah sampai 5 kg, jarak maksimal 5 km.</p>
               </div>
             </div>
           </div>
-        </section>
-      </div>
+          <small>Perkiraan berdasarkan kisaran harga per kilogram, bukan harga pasti.</small>
+        </div>
+      </section>
 
-      <!-- End Slider -->
-      <!-- Start Contact Us -->
-      <div class="wrapper-contactus">
-        <div class="contact-page">
-          <h2>Punya Pertanyaan Tentang Kami ?</h2>
-          <div class="contact-info">
-            <div class="item desc">
-              Ingin tau lebih lanjut tentang Rubisold dan Dribis ? Atau kamu
-              punya keluhan dan pertanyaan tentang aplikasi kami ? Ajukan
-              pertanyaan dan keluhan kamu disini.
+      <section class="bagian">
+        <div class="wadah">
+          <div class="lebih">
+            <img src="../img/orang-layanan1.webp" alt="Pengguna memesan jemput sampah lewat aplikasi Rubisold" loading="lazy" width="605" height="401" />
+            <div>
+              <h2>Apa sih kelebihan Rubisold?</h2>
+              <ol>
+                <li>
+                  <h3>Mudah digunakan</h3>
+                  <p>Aplikasi dan website kami dibuat supaya gampang dipakai siapa saja.</p>
+                </li>
+                <li>
+                  <h3>Marketplace bahan mentah</h3>
+                  <p>Butuh bahan untuk kerajinan? Beli bahan mentah langsung dari aplikasi.</p>
+                </li>
+                <li>
+                  <h3>Membuka lapangan pekerjaan</h3>
+                  <p>Siapa pun bisa bergabung, terutama remaja yang belum punya gelar.</p>
+                </li>
+              </ol>
             </div>
-            <div class="item"><img src="../img/Contactus.png" alt="" /></div>
-            <div class="item"></div>
-            <div class="item"></div>
           </div>
-          <form action="" class="contact-form">
-            <div class="form-box">
-              <div class="row50">
-                <div class="input-box">
-                  <span>Nama Lengkap</span>
-                  <input
-                    type="text"
-                    class="textb"
-                    placeholder="Nama Lengkap Kamu"
-                  />
+
+          <div class="dribis">
+            <div>
+              <h2>Bingung cari kerjaan? Yuk, jadi kurir kami!</h2>
+              <p>Unduh aplikasi Dribis, lengkapi berkas kamu, lalu tunggu verifikasi paling lambat 3 hari. Terbuka untuk masyarakat dengan latar pendidikan apa pun.</p>
+              <a class="tombol" href="downloadpage.html">Unduh Dribis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+            </div>
+            <img src="../img/orang-layanan2.webp" alt="Pilihan kurir sepeda, motor, dan truk di aplikasi Dribis" loading="lazy" width="592" height="360" />
+          </div>
+        </div>
+      </section>
+
+      <section class="bagian" style="padding-top: 0">
+        <div class="wadah">
+          <h2>Masih ragu? Lihat apa kata mereka</h2>
+          <div class="cerita">
+            <div>
+              <blockquote id="kutipan" aria-live="polite">Saya sebagai mahasiswi merasa sangat terbantu, karena uang yang dihasilkan dari pengelolaan botol plastik di aplikasi Rubisold dapat membantu menjalankan program organisasi di kampus saya.</blockquote>
+              <div class="cerita-ket">
+                <p><b id="cerita-nama">Firda Rista Satriani</b><span id="cerita-dari">Mahasiswi asal Jakarta</span></p>
+                <button class="tombol garis" id="arti" type="button" hidden>Terjemahkan</button>
+              </div>
+            </div>
+            <div class="wajah" role="group" aria-label="Pilih cerita">
+            <button type="button" aria-pressed="true" aria-label="Cerita Firda"><img src="../img/firda.webp" alt="" loading="lazy" width="76" height="76" /></button>
+            <button type="button" aria-pressed="false" aria-label="Cerita Reyzend"><img src="../img/reyzen.webp" alt="" loading="lazy" width="76" height="76" /></button>
+            <button type="button" aria-pressed="false" aria-label="Cerita Hartati"><img src="../img/hartati.webp" alt="" loading="lazy" width="76" height="76" /></button>
+            <button type="button" aria-pressed="false" aria-label="Cerita Pak Dedi"><img src="../img/dedi.webp" alt="" loading="lazy" width="76" height="76" /></button>
+            <button type="button" aria-pressed="false" aria-label="Cerita Bapak Nana"><img src="../img/paknana.webp" alt="" loading="lazy" width="76" height="76" /></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontak" class="bagian" style="padding-top: 0">
+        <div class="wadah kontak">
+          <div>
+            <h2>Punya pertanyaan tentang kami?</h2>
+            <p class="pengantar">Ingin tahu lebih lanjut tentang Rubisold dan Dribis, atau punya keluhan soal aplikasi kami? Tulis di sini.</p>
+            <img class="kontak-gambar" src="../img/Contactus.png" alt="" loading="lazy" width="532" height="498" />
+          </div>
+          <div class="formulir">
+            <!-- isi action dengan alamat penerima form (mis. Formspree) supaya pesan langsung terkirim -->
+            <form id="form-kontak" action="" method="post" novalidate>
+              <fieldset>
+                <legend>Tentang apa?</legend>
+                <div class="pilihan">
+                  <label><input class="sr" type="radio" name="topik" value="Pertanyaan" checked /><span>Pertanyaan</span></label>
+                  <label><input class="sr" type="radio" name="topik" value="Keluhan" /><span>Keluhan</span></label>
+                  <label><input class="sr" type="radio" name="topik" value="Jadi kurir" /><span>Jadi kurir</span></label>
+                  <label><input class="sr" type="radio" name="topik" value="Kerja sama" /><span>Kerja sama</span></label>
+                </div>
+              </fieldset>
+              <div class="dua">
+                <div class="isian">
+                  <label for="nama">Nama lengkap</label>
+                  <input id="nama" name="nama" type="text" autocomplete="name" required aria-describedby="salah-nama" />
+                  <div class="bawah"><span class="salah" id="salah-nama"></span></div>
+                </div>
+                <div class="isian">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@mail.com" required aria-describedby="salah-email" />
+                  <div class="bawah"><span class="salah" id="salah-email"></span></div>
                 </div>
               </div>
-
-              <div class="row50">
-                <div class="input-box">
-                  <span>Email</span>
-                  <input
-                    type="text"
-                    class="textb"
-                    placeholder="example@mail.com"
-                  />
-                </div>
+              <div class="isian">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" maxlength="500" required aria-describedby="salah-pesan"></textarea>
+                <div class="bawah"><span class="salah" id="salah-pesan"></span><span class="hitungan" id="hitungan">0/500</span></div>
               </div>
+              <button class="tombol" type="submit">Lanjut kirim <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+            </form>
+            <div class="siap" id="siap" hidden>
+              <h3 tabindex="-1">Tinggal satu langkah lagi</h3>
+              <p>Pesan dikirim lewat chat Instagram kami. Salin pesannya, lalu tempel di sana.</p>
+              <pre id="isi-pesan"></pre>
+              <a class="tombol" id="salin-buka" href="https://ig.me/m/rubisold_" target="_blank" rel="noopener">Salin dan buka Instagram</a>
+              <p id="status-salin" role="status"></p>
+              <button class="ubah" type="button">Ubah pesan</button>
             </div>
-            <div class="input-box">
-              <span>Pesan Untuk Kami </span>
-              <textarea placeholder="isi pesan ..."></textarea>
-              <input type="submit" class="btn" value="Kirim Pesan" />
-            </div>
-          </form>
+          </div>
         </div>
+      </section>
+
+      <dialog class="layar-video" id="layar-video" aria-label="Video pengenalan Rubisold">
+        <button type="button">Tutup</button>
+        <video src="../video/rubis-web.mp4" poster="../img/video-1.webp" preload="none" controls playsinline></video>
+      </dialog>
+    </main>
+
+    <footer class="kaki">
+      <div class="wadah">
+        <div>
+          <img src="../img/logoo.svg" alt="Rubisold" width="170" height="44" />
+          <p>Aplikasi layanan bank sampah nomor satu di Indonesia.</p>
+        </div>
+        <div>
+          <h2>Informasi</h2>
+          <ul>
+            <li><a href="index.html#layanan">Layanan</a></li>
+            <li><a href="index.html#tentang">Tentang Kami</a></li>
+            <li><a href="infopage.html#pantau">Pantau Sampah</a></li>
+            <li><a href="downloadpage.html">Unduh</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Lainnya</h2>
+          <ul>
+            <li><a href="infopage.html#jenis-sampah">Jenis Sampah</a></li>
+            <li><a href="infopage.html#artikel">Artikel</a></li>
+            <li><a href="infopage.html#event">Event Kami</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Media Sosial</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/rubisold_/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/@aplikasirubisold" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+        <small>© Copyright Rubisold 2023</small>
       </div>
-
-      <!-- End Contact Us -->
-
-      <!-- start footer -->
-      <footer>
-        <div class="container__footer">
-          <div class="box__footer">
-            <div class="logo">
-              <img src="../img/logoo.svg" alt="" />
-            </div>
-            <div class="terms">
-              <p>Aplikasi layanan bank sampah nomer satu di Indonesia.</p>
-              <br />
-              <p>© Copyright Rubisold 2023</p>
-            </div>
-          </div>
-          <div class="box__footer">
-            <h2>Informasi</h2>
-            <hr />
-            <a href="#">Layanan</a>
-            <a href="#">Tentang Kami</a>
-            <a href="#">Unduh</a>
-            <a href="#">Pantau Sampah</a>
-          </div>
-
-          <div class="box__footer">
-            <h2>Lainnya</h2>
-            <hr />
-            <a href="#">Jenis Sampah</a>
-            <a href="#">Artikel</a>
-            <a href="#">Event Kami</a>
-          </div>
-
-          <div class="footer-col">
-            <h2 class="title-medsos">Media Sosial</h2>
-            <hr class="hr-footer" />
-            <div class="social-links">
-              <a href="https://www.instagram.com/rubisold_/" target="_blank"><i class="fab fa-instagram"></i></a>
-              <a href="https://www.youtube.com/@aplikasirubisold" target="_blank"><i class="fab fa-youtube"></i></a>
-            </div>
-          </div>
-        </div>
-      </footer>
-      <!-- end footer -->
-    </div>
-
-    <script>
-      const observer = new IntersectionObserver((entries) => {
-        // Loop over the entries
-        entries.forEach((entry) => {
-          // If the element is visible
-          if (entry.isIntersecting) {
-            // Add the animation class
-            if (entry.target.classList.contains("cloud-layanan")) {
-              entry.target.classList.add("cloud-animation2");
-            } else if (entry.target.classList.contains("cloud-usp")) {
-              entry.target.classList.add("cloud-animation3");
-            } else if (entry.target.classList.contains("cloud-layanan2")) {
-              entry.target.classList.add("cloud-animation4");
-            }
-          }
-        });
-      });
-
-      observer.observe(document.querySelector(".cloud-layanan"));
-      observer.observe(document.querySelector(".cloud-usp"));
-      observer.observe(document.querySelector(".cloud-layanan2"));
-    </script>
-
-    <!-- Swiper JS -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
-
-    <!-- Initialize Swiper -->
-    <script>
-      var swiper = new Swiper(".mySwiper", {
-        effect: "coverflow",
-        grabCursor: true,
-        centeredSlides: true,
-        slidesPerView: "auto",
-        coverflowEffect: {
-          rotate: 0,
-          stretch: 0,
-          depth: 300,
-          modifier: 1,
-          slideShadows: false,
-        },
-        pagination: {
-          el: ".swiper-pagination",
-        },
-      });
-    </script>
+    </footer>
   </body>
 </html>

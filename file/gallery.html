@@ -1,71 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video | Rubisold</title>
+    <meta name="description" content="Video pengenalan, wawancara, dan cara pakai aplikasi Rubisold." />
     <link rel="icon" href="../img/logo-circle.ico" type="image/x-icon" />
-    <title>Responsive Video Playlist Tutorial</title>
-
-    <!-- custom css file link  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/gallery.css" />
+    <script src="../script/script.js" defer></script>
+    <script src="../script/video.js" defer></script>
   </head>
   <body>
-    <img src="../img/caret-left.svg" class="back" onclick="window.location.href='index.html'" />
-    <div class="title-gallery">
-      <h2>About Rubisold</h2>
-    </div>
-    <div class="container">
-      <div class="main-video-container">
-        <video src="../video/rubis.mp4" loop controls class="main-video"></video>
-        <h3 class="main-vid-title">Rubisold Pengenalan</h3>
+    <a class="lewati" href="#isi">Lewati ke isi</a>
+    <header class="menu-atas">
+      <div class="wadah">
+        <a class="logo" href="index.html"><img src="../img/logoo.svg" alt="Rubisold, ke beranda" width="148" height="38" /></a>
+        <button class="buka-menu" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+        <nav id="menu" aria-label="Menu utama">
+          <a href="index.html">Beranda</a>
+          <a href="infopage.html">Informasi</a>
+          <a href="gallery.html" aria-current="page">Video</a>
+          <a class="tombol" href="downloadpage.html">Unduh Aplikasi</a>
+        </nav>
       </div>
+    </header>
 
-      <div class="video-list-container">
-        <div class="list active">
-          <video src="../video/rubis.mp4" class="list-video"></video>
-          <h3 class="list-title">Rubisold Pengenalan</h3>
-        </div>
-
-        <div class="list">
-          <video src="../video/Wawancara bersama Pak Nana tentang _Pentingnya Sampah Bagi Kehidupan Sehari hari_.mp4" class="list-video"></video>
-          <h3 class="list-title">Wawancara Bersama Pak Nana</h3>
-        </div>
-
-        <div class="list">
-          <video src="../video/PENGGUNAAN APLIKASI RUBISOLD - DEMO.mp4" class="list-video"></video>
-          <h3 class="list-title">Penggunaan Aplikasi Rubisold</h3>
-        </div>
-
-        <div class="list">
-          <video src="../video/Interview bersama Pengepul.mp4" class="list-video"></video>
-          <h3 class="list-title">Interview Bersama Pengepul</h3>
-        </div>
-
-        <div class="list">
-          <video src="../video/videoplayback.mp4" class="list-video"></video>
-          <h3 class="list-title">Wawancara Dengan Pak dedi</h3>
+    <main id="isi">
+      <div class="wadah putaran">
+        <h1>Video Rubisold</h1>
+        <div class="susun">
+          <div>
+            <video id="pemutar" src="../video/rubis-web.mp4" poster="../img/video-1.webp" preload="none" controls playsinline></video>
+            <h2 id="judul-video" aria-live="polite">Rubisold Pengenalan</h2>
+          </div>
+          <ul class="daftar">
+            <li><button type="button" data-video="../video/rubis-web.mp4" aria-pressed="true"><img src="../img/video-1.webp" alt="" width="640" height="360" /><span>Rubisold Pengenalan</span></button></li>
+            <li><button type="button" data-video="../video/Wawancara bersama Pak Nana tentang _Pentingnya Sampah Bagi Kehidupan Sehari hari_.mp4" aria-pressed="false"><img src="../img/video-2.webp" alt="" width="640" height="360" /><span>Wawancara Bersama Pak Nana</span></button></li>
+            <li><button type="button" data-video="../video/PENGGUNAAN APLIKASI RUBISOLD - DEMO.mp4" aria-pressed="false"><img src="../img/video-3.webp" alt="" width="640" height="360" /><span>Penggunaan Aplikasi Rubisold</span></button></li>
+            <li><button type="button" data-video="../video/Interview bersama Pengepul.mp4" aria-pressed="false"><img src="../img/video-4.webp" alt="" width="640" height="360" /><span>Interview Bersama Pengepul</span></button></li>
+            <li><button type="button" data-video="../video/videoplayback.mp4" aria-pressed="false"><img src="../img/video-5.webp" alt="" width="640" height="360" /><span>Wawancara Dengan Pak Dedi</span></button></li>
+          </ul>
         </div>
       </div>
-    </div>
+    </main>
 
-    <!-- custom js file link  -->
-    <script>
-      let videoList = document.querySelectorAll(".video-list-container .list");
-
-      videoList.forEach((vid) => {
-        vid.onclick = () => {
-          videoList.forEach((remove) => {
-            remove.classList.remove("active");
-          });
-          vid.classList.add("active");
-          let src = vid.querySelector(".list-video").src;
-          let title = vid.querySelector(".list-title").innerHTML;
-          document.querySelector(".main-video-container .main-video").src = src;
-          document.querySelector(".main-video-container .main-video").play();
-          document.querySelector(".main-video-container .main-vid-title").innerHTML = title;
-        };
-      });
-    </script>
+    <footer class="kaki">
+      <div class="wadah">
+        <div>
+          <img src="../img/logoo.svg" alt="Rubisold" width="170" height="44" />
+          <p>Aplikasi layanan bank sampah nomor satu di Indonesia.</p>
+        </div>
+        <div>
+          <h2>Informasi</h2>
+          <ul>
+            <li><a href="index.html#layanan">Layanan</a></li>
+            <li><a href="index.html#tentang">Tentang Kami</a></li>
+            <li><a href="infopage.html#pantau">Pantau Sampah</a></li>
+            <li><a href="downloadpage.html">Unduh</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Lainnya</h2>
+          <ul>
+            <li><a href="infopage.html#jenis-sampah">Jenis Sampah</a></li>
+            <li><a href="infopage.html#artikel">Artikel</a></li>
+            <li><a href="infopage.html#event">Event Kami</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Media Sosial</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/rubisold_/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/@aplikasirubisold" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+        <small>© Copyright Rubisold 2023</small>
+      </div>
+    </footer>
   </body>
 </html>
