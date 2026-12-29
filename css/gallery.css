@@ -1,147 +1,68 @@
-* {
-  font-family: "DM Sans", sans-serif;
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  outline: none;
-  border: none;
-  text-decoration: none;
-  text-transform: capitalize;
+.putaran {
+  padding-block: clamp(28px, 4vw, 56px) 0;
 }
 
-img.back{
-  position: absolute;
-  top: 32px;
-  left: 32px;
-  cursor: pointer;
+.putaran h1 {
+  margin-bottom: 28px;
+  font-size: clamp(2rem, 1.3rem + 2.8vw, 3.4rem);
 }
 
-.title-gallery {
-  text-align: center;
-  margin-top: 20px;
-  font-size: 34px;
+.susun {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: 32px;
+  align-items: start;
 }
 
-body {
-  background-color: white;
-  padding: 20px;
-}
-
-.container {
-  max-width: 1200px;
-  margin: 100px auto;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 20px;
-}
-
-.container .main-video-container {
-  flex: 1 1 700px;
-  border-radius: 5px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-  background-color: #fff;
-  padding: 15px;
-}
-
-.container .main-video-container .main-video {
-  margin-bottom: 7px;
-  border-radius: 5px;
+#pemutar {
   width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--r);
+  background: #0c1a10;
 }
 
-.container .main-video-container .main-vid-title {
-  font-size: 20px;
-  color: #444;
+.susun h2 {
+  margin-top: 18px;
+  font-size: clamp(1.4rem, 1rem + 1.3vw, 2rem);
 }
 
-.container .video-list-container {
-  flex: 1 1 350px;
-  height: 485px;
-  overflow-y: scroll;
-  border-radius: 5px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-  background-color: #fff;
-  padding: 15px;
+.daftar {
+  list-style: none;
 }
 
-.container .video-list-container::-webkit-scrollbar {
-  width: 10px;
-}
-
-.container .video-list-container::-webkit-scrollbar-track {
-  background-color: #fff;
-  border-radius: 5px;
-}
-
-.container .video-list-container::-webkit-scrollbar-thumb {
-  background-color: #444;
-  border-radius: 5px;
-}
-
-.container .video-list-container .list {
-  display: flex;
+.daftar button {
+  display: grid;
+  grid-template-columns: 136px 1fr;
   align-items: center;
-  gap: 15px;
-  padding: 10px;
-  background-color: #eee;
-  cursor: pointer;
-  border-radius: 5px;
-  margin-bottom: 10px;
+  gap: 16px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: left;
 }
 
-.container .video-list-container .list:last-child {
-  margin-bottom: 0;
+.daftar button:hover {
+  background: var(--hijau-muda);
 }
 
-.container .video-list-container .list.active {
-  background-color: #444;
-}
-
-.container .video-list-container .list.active .list-title {
+.daftar button[aria-pressed="true"] {
+  background: var(--tinta);
   color: #fff;
+  font-weight: 700;
 }
 
-.container .video-list-container .list .list-video {
-  width: 100px;
-  border-radius: 5px;
+.daftar img {
+  width: 136px;
+  aspect-ratio: 16 / 9;
+  border-radius: 9px;
+  object-fit: cover;
 }
 
-.container .video-list-container .list .list-title {
-  font-size: 17px;
-  color: #444;
-}
-
-@media (max-width: 1200px) {
-  .container {
-    margin: 0;
-  }
-}
-
-@media (max-width: 450px) {
-  .container .main-video-container .main-vid-title {
-    font-size: 15px;
-    text-align: center;
-  }
-
-  .container .video-list-container .list {
-    flex-flow: column;
-    gap: 10px;
-  }
-
-  .container .video-list-container .list .list-video {
-    width: 100%;
-  }
-
-  .container .video-list-container .list .list-title {
-    font-size: 15px;
-    text-align: center;
-  }
-}
-
-@media (max-width: 600px) {
-  .title-gallery {
-    font-size: 20px;
-    margin: 8px 0 24px;
+@media (max-width: 860px) {
+  .susun {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
   }
 }
